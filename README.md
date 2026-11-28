@@ -13,7 +13,7 @@
 
 - [ ] An installer for Nintendo 3DS games (Citra) 🍋
 - [X] List for Minecraft command
-- [X] TCG Video games ⏳ 
+- [ ] TCG Video games ⏳ 
 
 <!---
 Naiik0-0/Naiik0-0 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
